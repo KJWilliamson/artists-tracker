@@ -10,5 +10,5 @@ Track your favorite artists — an A–Z letter bar, playlist player, and Top 10
 
 ## The site
 
-- `index.html` — the whole tracker in one static file. Open it in a browser or deploy it anywhere static hosting works.
+- `artists-tracker-static.html` — the whole tracker in one static file. Open it in a browser or deploy it anywhere static hosting works (it is deployed as `index.html` on Netlify).
 - Deployed with Netlify Drop: https://artists-tracker.netlify.app/
